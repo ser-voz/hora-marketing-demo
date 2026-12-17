@@ -1,0 +1,1 @@
+var e=`https://ser-voz.github.io/hora-demo/`,t={calendar:e+`admin/`,booking:e+`booking/?layout=cards`,requests:e+`admin/#Bookings`};export{t};
